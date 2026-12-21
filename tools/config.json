@@ -1,0 +1,33 @@
+{
+ "n": 3412,
+ "name": "Leafy Greens Sowing Calendar",
+ "function": "turns a sowing day for lettuce heads into germination, harvest and succession dates",
+ "palette": "#84cc16",
+ "layout": "dial",
+ "port": 34120,
+ "defaults": [
+  60.0,
+  5.0,
+  40.0,
+  14.0
+ ],
+ "result": [
+  65.0,
+  100.0,
+  74.0,
+  35.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #84cc1650 24 24 52 24 96 #84cc1668 94 94 66 96 20Z M28 92 #84cc1648 62 70 42 92 26\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"7\"/></svg>"
+}
