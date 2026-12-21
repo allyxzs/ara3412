@@ -1,0 +1,10 @@
+name: ara3412
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leafy Greens Sowing Calendar — turns a sowing day for lettuce heads into germination, harvest and succession dates (ARA 3412, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3412:
+    main: src/main.cr
